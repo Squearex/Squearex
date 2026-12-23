@@ -4,7 +4,7 @@
 
 <div align="center">
   <a href="https://readme-typing-svg.demolab.com">
-    <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&pause=1400&color=00F0FF&center=true&vCenter=true&width=680&lines=%E2%9A%A1%20Founder%20%40%20SX%20Development;%F0%9F%9B%A0%EF%B8%8F%20SCUM%20internals%20%C2%B7%20LiteMod%20%C2%B7%20LiteM;%F0%9F%8C%89%20XONE%20Bridge%20%C2%B7%20Server%20Infrastructure;%F0%9F%94%A7%20C%2B%2B%20%2F%20C%23%20%2F%20Rust%20%2F%20Go%20%2F%20TypeScript;%F0%9F%94%8D%20Reverse%20Engineering%20%26%20IDA%20Pro" alt="Typing SVG" />
+    <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&pause=1400&color=63BCE7&center=true&vCenter=true&width=680&lines=%E2%9A%A1%20Founder%20%40%20SX%20Development;%F0%9F%9B%A0%EF%B8%8F%20SCUM%20internals%20%C2%B7%20LiteMod%20%C2%B7%20LiteM;%F0%9F%8C%89%20XONE%20Bridge%20%C2%B7%20Server%20Infrastructure;%F0%9F%94%A7%20C%2B%2B%20%2F%20C%23%20%2F%20Rust%20%2F%20Go%20%2F%20TypeScript;%F0%9F%94%8D%20Reverse%20Engineering%20%26%20IDA%20Pro" alt="Typing SVG" />
   </a>
 </div>
 
@@ -116,12 +116,12 @@ struct Developer {
 ### 📊 Telemetry & Activity
 
 <div align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=Squearex&show_icons=true&rank_icon=github&theme=tokyonight&hide_border=true&bg_color=0b0f19&title_color=00f0ff&icon_color=ff007f&text_color=94a3b8&border_radius=10" alt="GitHub Stats" />
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=Squearex&layout=compact&langs_count=8&hide=html,css,scss&theme=tokyonight&hide_border=true&bg_color=0b0f19&title_color=00f0ff&text_color=94a3b8&border_radius=10" alt="Top Languages" />
+  <img src="https://github-readme-stats.vercel.app/api?username=Squearex&show_icons=true&rank_icon=github&theme=tokyonight&hide_border=true&bg_color=03070d&title_color=63bce7&icon_color=38bdf8&text_color=8aa3b4&border_radius=10" alt="GitHub Stats" />
+  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=Squearex&layout=compact&langs_count=8&hide=html,css,scss&theme=tokyonight&hide_border=true&bg_color=03070d&title_color=63bce7&text_color=8aa3b4&border_radius=10" alt="Top Languages" />
 </div>
 
 <div align="center">
-  <img src="https://streak-stats.demolab.com?user=Squearex&theme=tokyonight&hide_border=true&background=0b0f19&ring=00f0ff&fire=ff007f&currStreakLabel=00f0ff&sideLabels=94a3b8&dates=5d7697&border_radius=10" alt="GitHub Streak" />
+  <img src="https://streak-stats.demolab.com?user=Squearex&theme=tokyonight&hide_border=true&background=03070d&ring=63bce7&fire=11bcff&currStreakLabel=63bce7&sideLabels=8aa3b4&dates=5c7d91&border_radius=10" alt="GitHub Streak" />
 </div>
 
 ---
