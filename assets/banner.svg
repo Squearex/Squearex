@@ -1,0 +1,68 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1280 300" width="1280" height="300" role="img" aria-label="Squearex — SX Development">
+  <title>Squearex — SX Development</title>
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#05080f"/>
+      <stop offset="1" stop-color="#0c1628"/>
+    </linearGradient>
+    <radialGradient id="glowC" cx="50%" cy="50%" r="50%">
+      <stop offset="0" stop-color="#00f0ff" stop-opacity=".34"/>
+      <stop offset="1" stop-color="#00f0ff" stop-opacity="0"/>
+    </radialGradient>
+    <radialGradient id="glowM" cx="50%" cy="50%" r="50%">
+      <stop offset="0" stop-color="#ff007f" stop-opacity=".3"/>
+      <stop offset="1" stop-color="#ff007f" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="title" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#38f6ff"/>
+      <stop offset=".52" stop-color="#f2fdff"/>
+      <stop offset="1" stop-color="#ff4d9d"/>
+    </linearGradient>
+    <linearGradient id="rule" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#00f0ff" stop-opacity="0"/>
+      <stop offset=".5" stop-color="#00f0ff" stop-opacity=".95"/>
+      <stop offset="1" stop-color="#ff007f" stop-opacity="0"/>
+    </linearGradient>
+    <pattern id="grid" width="48" height="48" patternUnits="userSpaceOnUse">
+      <path d="M48 0H0V48" fill="none" stroke="#1c3151" stroke-width="1"/>
+    </pattern>
+  </defs>
+
+  <rect width="1280" height="300" fill="url(#bg)"/>
+  <rect width="1280" height="300" fill="url(#grid)" opacity=".4"/>
+
+  <ellipse cx="120" cy="20" rx="440" ry="240" fill="url(#glowC)" opacity=".85">
+    <animate attributeName="opacity" values=".85;.55;.85" dur="7s" repeatCount="indefinite"/>
+  </ellipse>
+  <ellipse cx="1180" cy="290" rx="440" ry="240" fill="url(#glowM)" opacity=".8">
+    <animate attributeName="opacity" values=".8;.5;.8" dur="9s" repeatCount="indefinite"/>
+  </ellipse>
+
+  <g fill="none" stroke="#2a4266" stroke-width="1.5" opacity=".8">
+    <path d="M28 56V28H56"/>
+    <path d="M1252 56V28H1224"/>
+    <path d="M28 244V272H56"/>
+    <path d="M1252 244V272H1224"/>
+  </g>
+
+  <g font-family="ui-monospace,'Cascadia Code','SF Mono',Consolas,monospace" font-size="13" fill="#5d7697" letter-spacing="2">
+    <text x="64" y="37">// SX-DEVELOPMENT</text>
+    <text x="1216" y="37" text-anchor="end">39.93&#176;N 32.85&#176;E &#183; ANKARA</text>
+    <text x="64" y="282">0x53 0x51 0x55 0x45 0x41 0x52 0x45 0x58</text>
+    <text x="1216" y="282" text-anchor="end">EST. SX</text>
+  </g>
+
+  <g transform="translate(640,46)">
+    <circle r="23" fill="#E30A17"/>
+    <circle cx="0" cy="0" r="13" fill="#ffffff"/>
+    <circle cx="5" cy="0" r="10.6" fill="#E30A17"/>
+    <polygon points="0.00,-6.20 1.53,-2.10 5.90,-1.92 2.47,0.80 3.64,5.02 0.00,2.60 -3.64,5.02 -2.47,0.80 -5.90,-1.92 -1.53,-2.10" fill="#ffffff" transform="translate(9.2,0)"/>
+  </g>
+
+  <text x="640" y="172" text-anchor="middle" font-family="ui-monospace,'Cascadia Code','SF Mono',Consolas,monospace" font-size="104" font-weight="800" letter-spacing="16" fill="url(#title)">SQUEAREX</text>
+
+  <rect x="320" y="198" width="640" height="2" rx="1" fill="url(#rule)"/>
+
+  <text x="640" y="234" text-anchor="middle" font-family="ui-monospace,'Cascadia Code','SF Mono',Consolas,monospace" font-size="19" letter-spacing="6" fill="#a7bcd6">SX DEVELOPMENT &#183; SYSTEMS &amp; REVERSE ENGINEERING</text>
+  <text x="640" y="268" text-anchor="middle" font-family="ui-monospace,'Cascadia Code','SF Mono',Consolas,monospace" font-size="14" letter-spacing="4" fill="#617a9b">C++ &#183; C# &#183; RUST &#183; GO &#183; TYPESCRIPT &#183; REVERSE ENGINEERING</text>
+</svg>
