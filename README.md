@@ -92,7 +92,7 @@ struct Developer {
 ---
 
 <div align="center">
-  <img src="assets/ataturk.png" alt="Gazi Mustafa Kemal Atatürk" width="420" />
+  <img src="assets/ataturk.png" alt="Portrait of Mustafa Kemal Atatürk" width="320" />
 
   <h3>Gazi Mustafa Kemal Atatürk</h3>
 
