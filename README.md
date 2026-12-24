@@ -1,6 +1,6 @@
 <div align="center">
   <a href="https://sxside.com">
-    <img src="assets/banner.svg" alt="SX Development — Squearex" width="100%" />
+    <img src="assets/banner.svg?v=2" alt="SX Development — Squearex" width="100%" />
   </a>
 
   <br /><br />
