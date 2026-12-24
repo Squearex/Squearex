@@ -1,51 +1,55 @@
-<div align="center">
-  <img src="assets/banner.svg" alt="Squearex — SX Development" width="100%" />
-</div>
+<h1 align="center">Squearex</h1>
 
-<div align="center">
-  <strong>Founder &amp; Systems Architect · SX Development</strong><br />
-  SCUM server tooling, LiteMod ecosystems and high-performance infrastructure
-</div>
+<p align="center">
+  <strong>Founder &amp; Systems Architect at SX Development</strong><br />
+  Systems software, SCUM server tooling, and Windows desktop applications
+</p>
+<p align="center">
+  <a href="https://sxside.com">SX Development</a> ·
+  <a href="https://github.com/Squearex?tab=repositories">GitHub repositories</a>
+</p>
 
 ---
 
 ### About
 
-I build systems software and server infrastructure, focusing on SCUM internals, LiteMod and the XONE ecosystem. My work spans low-level development, reverse engineering, and modern desktop and web applications.
+Founder of SX Development, focused on systems software, server infrastructure, and desktop products. My work spans SCUM internals and modding, low-level engineering, reverse engineering, and modern web applications.
 
----
-### Featured Projects
+### Current Project
 
-| Project | What it is | Availability |
+**Nectar** — a Windows desktop shell bringing together a menubar, Dynamic Island-style interface, Dock, and Spotlight launcher. Built with Tauri, React, Rust, and TypeScript. The source repository is currently private.
+
+### Selected Work
+
+| Project | Description | Availability |
 | :--- | :--- | :--- |
-| 🌌 **Aether Client Releases** | Closed-source binary distribution for the Aether Launcher | [Public releases](https://github.com/Squearex/aether-client-releases) |
-| 🍎 **Nectar** | A macOS-inspired shell for Windows, with a menubar, Dynamic Island, Dock and Spotlight launcher | Source repository is private |
-| 🛡️ **SCUM LiteMod & XONE Bridge** | SCUM server modding and server-integration tooling | Source repositories are private |
-| 🔐 **BlackVault** | Zero-knowledge, end-to-end encrypted vault | Source repository is private |
+| **SCUM LiteMod** | C++ modding framework for SCUM dedicated servers, with hook and plugin infrastructure | Private source |
+| **SCUM LiteM SDK** | Low-level SDK for SCUM engine structures, dynamic offsets, and C interfaces | Private source |
+| **XONE Bridge** | Go-based bridge and automation for SCUM server infrastructure | Private source |
+| **BlackVault** | Zero-knowledge, end-to-end encrypted vault | Private source |
+| **Aether Client Releases** | Binary distribution for the Aether Launcher | [Public releases](https://github.com/Squearex/aether-client-releases) |
 
-<p align="center"><sub>More of my work is in private repositories. Visit <a href="https://sxside.com">SX Development</a> for more.</sub></p>
+### Areas of Expertise
 
----
-
-### Focus Areas
-
-- ⚡ **SCUM Internals & Modding** — memory injection, hook engines, binary analysis, custom SDK generation and client modifications (**LiteMod**, **LiteM**).
-- 🌉 **Server Infrastructure & XONE Ecosystem** — dedicated server orchestration, event bridges (**XONE Bridge**) and high-reliability daemons.
-- 🛠️ **Systems & Low-Level Development** — high-performance, memory-efficient tooling in **C++**, **C#**, **C**, **Rust** and **Go**.
-- 🔍 **Reverse Engineering** — deep binary disassembly, struct reconstruction and dynamic analysis with **IDA Pro**.
-- 🌐 **Modern Web Dashboards & Desktop Apps** — web platforms on **Next.js** / **TypeScript** and native desktop tools on **Tauri**.
-
----
+- **Systems engineering:** performance-oriented tools in C++, C#, C, Rust, and Go.
+- **Game technology:** SCUM server internals, modding frameworks, SDK generation, and server automation.
+- **Reverse engineering:** binary analysis, structure reconstruction, and dynamic analysis.
+- **Product development:** Windows desktop applications, web dashboards, and infrastructure tooling.
 
 ### Technology
 
 | Focus | Technologies |
 | :--- | :--- |
-| Systems & low-level | `C++20` · `C` · `C#` · `Rust` · `Go` · `Lua` |
-| Applications & web | `TypeScript` · `JavaScript` · `React` · `Next.js` · `Tauri` · `Tailwind CSS` · `Node.js` |
-| Engineering & infrastructure | `IDA Pro` · `MinHook` · `CMake` · `PowerShell` · `Git` · `MySQL` · `Cloudflare` · `Linux` |
+| Systems | `C++20` · `C` · `C#` · `Rust` · `Go` · `Lua` |
+| Applications | `TypeScript` · `JavaScript` · `React` · `Next.js` · `Tauri` · `Tailwind CSS` · `Node.js` |
+| Tools & infrastructure | `IDA Pro` · `MinHook` · `CMake` · `PowerShell` · `Git` · `MySQL` · `Cloudflare` · `Linux` |
+
+### Contact
+
+For SX Development information and project updates, visit [sxside.com](https://sxside.com).
 
 ---
+
 <div align="center">
   <img src="assets/ataturk.png" alt="Portrait of Mustafa Kemal Atatürk" width="320" />
 
@@ -71,10 +75,4 @@ I build systems software and server infrastructure, focusing on SCUM internals, 
 
 <div align="center">
   <img src="https://streak-stats.demolab.com?user=Squearex&theme=tokyonight&hide_border=true&background=03070d&ring=63bce7&fire=11bcff&currStreakLabel=63bce7&sideLabels=8aa3b4&dates=5c7d91&border_radius=10" alt="GitHub Streak" />
-</div>
-
----
-
-<div align="center">
-  <img src="assets/footer.svg" alt="SX Development — sxside.com" width="100%" />
 </div>
