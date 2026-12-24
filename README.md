@@ -1,6 +1,4 @@
-<p align="center">
-  <img src="assets/sx-development.svg" alt="SX Development" width="620" />
-</p>
+<h1 align="center"><span style="color:#63bce7">SX</span> <span style="color:#ffffff">Development</span></h1>
 
 <p align="center">
   <strong>Squearex · Founder &amp; Systems Architect</strong><br />
