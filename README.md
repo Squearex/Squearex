@@ -6,6 +6,7 @@
   <strong>Founder &amp; Systems Architect · SX Development</strong><br />
   SCUM server tooling, LiteMod ecosystems and high-performance infrastructure
 </div>
+
 ---
 
 ### About
