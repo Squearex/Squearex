@@ -1,12 +1,12 @@
 <div align="center">
   <a href="https://sxside.com">
-    <img src="assets/banner.svg?v=2" alt="SX Development — Squearex" width="100%" />
+    <img src="assets/banner.png?v=1" alt="SX Development — Squearex" width="100%" />
   </a>
 
   <br />
 
   <a href="https://sxside.com">
-    <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=500&size=15&duration=3000&pause=1400&color=38BDF8&center=true&vCenter=true&width=640&height=32&lines=Founder+%40+SX+Development+%C2%B7+Ankara%2C+T%C3%BCrkiye;Systems+Software+%C2%B7+SCUM+Internals+%C2%B7+Reverse+Engineering;Building+Nectar+%E2%80%94+Native+Windows+Desktop+Shell;C%2B%2B+%C2%B7+Rust+%C2%B7+Go+%C2%B7+TypeScript+%C2%B7+C" alt="Typing intro" />
+    <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=500&size=15&duration=3000&pause=1400&color=38BDF8&center=true&vCenter=true&width=640&height=32&lines=Founder+%40+SX+Development+%C2%B7+Ankara%2C+T%C3%BCrkiye;Systems+Software+%C2%B7+SCUM+Internals+%C2%B7+Reverse+Engineering;SCUM+LiteMod+%C2%B7+XONE+Bridge+%C2%B7+BlackVault;C%2B%2B+%C2%B7+Rust+%C2%B7+Go+%C2%B7+TypeScript+%C2%B7+C" alt="Typing intro" />
   </a>
 
   <br />
