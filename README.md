@@ -6,76 +6,86 @@
   <br /><br />
 
   <a href="https://sxside.com">
-    <img src="https://img.shields.io/badge/sxside.com-03070d?style=for-the-badge&logo=googlechrome&logoColor=38bdf8" alt="SX Development Website" />
+    <img src="https://img.shields.io/badge/Website-sxside.com-03070d?style=for-the-badge&logo=googlechrome&logoColor=38bdf8&labelColor=0b121e" alt="SX Development Website" />
   </a>
   <a href="https://github.com/Squearex?tab=repositories">
-    <img src="https://img.shields.io/badge/Repositories-03070d?style=for-the-badge&logo=github&logoColor=ffffff" alt="GitHub Repositories" />
+    <img src="https://img.shields.io/badge/GitHub-Repositories-03070d?style=for-the-badge&logo=github&logoColor=ffffff&labelColor=0b121e" alt="GitHub Repositories" />
+  </a>
+  <a href="https://github.com/Squearex/aether-client-releases">
+    <img src="https://img.shields.io/badge/Releases-Aether_Client-03070d?style=for-the-badge&logo=rocket&logoColor=38bdf8&labelColor=0b121e" alt="Aether Client Releases" />
   </a>
 </div>
 
 <br />
 
-### About
+## ⚡ About
 
-Founder of **SX Development**, focused on systems software, server infrastructure, and desktop products. My work spans SCUM internals and modding, low-level engineering, reverse engineering, and modern web applications.
-
----
-
-### Current Project
-
-> **Nectar** — A Windows desktop shell bringing together a menubar, Dynamic Island-style interface, Dock, and Spotlight launcher.
->
-> `Tauri` · `Rust` · `React` · `TypeScript` · *Private repository*
+Founder of **SX Development**, focused on **systems software**, **server infrastructure**, and **native desktop products**. My work spans SCUM internals and modding, low-level engineering, reverse engineering, and modern web applications.
 
 ---
 
-### Selected Work
+## 🚀 Current Focus
 
-| Project | Description | Availability |
-| :--- | :--- | :---: |
-| **SCUM LiteMod** | C++ modding framework for SCUM dedicated servers, with hook and plugin infrastructure | ![Private](https://img.shields.io/badge/Private-0b121e?style=flat-square&logoColor=8aa3b4) |
-| **SCUM LiteM SDK** | Low-level SDK for SCUM engine structures, dynamic offsets, and C interfaces | ![Private](https://img.shields.io/badge/Private-0b121e?style=flat-square&logoColor=8aa3b4) |
-| **XONE Bridge** | Go-based bridge and automation for SCUM server infrastructure | ![Private](https://img.shields.io/badge/Private-0b121e?style=flat-square&logoColor=8aa3b4) |
-| **BlackVault** | Zero-knowledge, end-to-end encrypted vault | ![Private](https://img.shields.io/badge/Private-0b121e?style=flat-square&logoColor=8aa3b4) |
-| **Aether Client** | Binary distribution for the Aether Launcher | [![Public Releases](https://img.shields.io/badge/Public_Releases-0ea5e9?style=flat-square&logo=github&logoColor=ffffff)](https://github.com/Squearex/aether-client-releases) |
+<table>
+  <tr>
+    <td>
+      <h3>🍯 Nectar — Windows Desktop Shell</h3>
+      <p>A next-generation Windows desktop shell bringing together a <b>menubar</b>, <b>Dynamic Island-style interface</b>, <b>Dock</b>, and <b>Spotlight launcher</b>.</p>
+      <p>
+        <img src="https://img.shields.io/badge/Tauri-0b121e?style=flat-square&logo=tauri&logoColor=FFC131" alt="Tauri" />
+        <img src="https://img.shields.io/badge/Rust-0b121e?style=flat-square&logo=rust&logoColor=ffffff" alt="Rust" />
+        <img src="https://img.shields.io/badge/React-0b121e?style=flat-square&logo=react&logoColor=61DAFB" alt="React" />
+        <img src="https://img.shields.io/badge/TypeScript-0b121e?style=flat-square&logo=typescript&logoColor=3178C6" alt="TypeScript" />
+        <img src="https://img.shields.io/badge/Status-Private_Repo-03070d?style=flat-square&logo=lock&logoColor=38bdf8" alt="Private Repo" />
+      </p>
+    </td>
+  </tr>
+</table>
 
 ---
 
-### Areas of Expertise
+## 🛠️ Selected Work
 
-- **Systems Engineering** — Performance-oriented tools and native components in C++, C#, C, Rust, and Go.
-- **Game Technology** — SCUM server internals, modding frameworks, SDK generation, and server automation.
-- **Reverse Engineering** — Binary analysis, memory structure reconstruction, and dynamic analysis.
-- **Product Development** — Windows desktop applications, web dashboards, and infrastructure tooling.
+| Project | Description | Stack | Availability |
+| :--- | :--- | :---: | :---: |
+| 🔧 **SCUM LiteMod** | C++ modding framework for SCUM dedicated servers with hook & plugin infrastructure | `C++20` | ![Private](https://img.shields.io/badge/Private-0b121e?style=flat-square&logo=github&logoColor=8aa3b4) |
+| 🧩 **SCUM LiteM SDK** | Low-level SDK for SCUM engine structures, dynamic offsets, and C interfaces | `C / C++` | ![Private](https://img.shields.io/badge/Private-0b121e?style=flat-square&logo=github&logoColor=8aa3b4) |
+| 🌉 **XONE Bridge** | Go-based bridge and automation layer for SCUM server infrastructure | `Go` | ![Private](https://img.shields.io/badge/Private-0b121e?style=flat-square&logo=github&logoColor=8aa3b4) |
+| 🔐 **BlackVault** | Zero-knowledge, end-to-end encrypted vault | `Security` | ![Private](https://img.shields.io/badge/Private-0b121e?style=flat-square&logo=github&logoColor=8aa3b4) |
+| 📦 **Aether Client** | Binary distribution and release pipeline for the Aether Launcher | `Releases` | [![Public](https://img.shields.io/badge/Public_Releases-0ea5e9?style=flat-square&logo=github&logoColor=ffffff)](https://github.com/Squearex/aether-client-releases) |
 
 ---
 
-### Technology
+## 🎯 Areas of Expertise
+
+| Domain | Focus |
+| :--- | :--- |
+| ⚙️ **Systems Engineering** | Performance-oriented native tools and low-level modules in C++, C#, C, Rust, and Go. |
+| 🎮 **Game Technology** | SCUM server internals, modding frameworks, SDK generation, and server automation. |
+| 🔬 **Reverse Engineering** | Binary analysis, memory structure reconstruction, and dynamic analysis. |
+| 🖥️ **Product Development** | Windows desktop applications, real-time web dashboards, and infrastructure tooling. |
+
+---
+
+## 💻 Tech Stack
 
 <div align="center">
-  <img src="https://img.shields.io/badge/C%2B%2B20-0b121e?style=flat-square&logo=cplusplus&logoColor=38bdf8" alt="C++20" />
-  <img src="https://img.shields.io/badge/C-0b121e?style=flat-square&logo=c&logoColor=A8B9CC" alt="C" />
-  <img src="https://img.shields.io/badge/C%23-0b121e?style=flat-square&logo=csharp&logoColor=9b72f2" alt="C#" />
-  <img src="https://img.shields.io/badge/Rust-0b121e?style=flat-square&logo=rust&logoColor=ffffff" alt="Rust" />
-  <img src="https://img.shields.io/badge/Go-0b121e?style=flat-square&logo=go&logoColor=00ADD8" alt="Go" />
-  <img src="https://img.shields.io/badge/TypeScript-0b121e?style=flat-square&logo=typescript&logoColor=3178C6" alt="TypeScript" />
-  <img src="https://img.shields.io/badge/JavaScript-0b121e?style=flat-square&logo=javascript&logoColor=F7DF1E" alt="JavaScript" />
-  <img src="https://img.shields.io/badge/Lua-0b121e?style=flat-square&logo=lua&logoColor=63bce7" alt="Lua" />
-  <img src="https://img.shields.io/badge/Python-0b121e?style=flat-square&logo=python&logoColor=3776AB" alt="Python" />
-  <img src="https://img.shields.io/badge/Java-0b121e?style=flat-square&logo=openjdk&logoColor=ED8B00" alt="Java" />
+  <img src="https://skillicons.dev/icons?i=cpp,c,cs,rust,go,ts,js,lua,py,java&perline=10&theme=dark" alt="Languages" />
+  <br /><br />
+  <img src="https://skillicons.dev/icons?i=react,nextjs,tauri,tailwind,nodejs,cmake,git,mysql,cloudflare,linux&perline=10&theme=dark" alt="Frameworks and Tools" />
 </div>
 
 <br />
 
-| Focus | Technologies |
-| :--- | :--- |
-| **Systems** | `C++20` · `C` · `C#` · `Rust` · `Go` · `Lua` |
-| **Applications** | `TypeScript` · `JavaScript` · `React` · `Next.js` · `Tauri` · `Tailwind CSS` · `Node.js` |
-| **Tools & Infrastructure** | `IDA Pro` · `MinHook` · `CMake` · `PowerShell` · `Git` · `MySQL` · `Cloudflare` · `Linux` |
+<div align="center">
+  <img src="https://img.shields.io/badge/IDA_Pro-0b121e?style=flat-square&logo=hackthebox&logoColor=38bdf8" alt="IDA Pro" />
+  <img src="https://img.shields.io/badge/MinHook-0b121e?style=flat-square&logo=cplusplus&logoColor=38bdf8" alt="MinHook" />
+  <img src="https://img.shields.io/badge/PowerShell-0b121e?style=flat-square&logo=powershell&logoColor=38bdf8" alt="PowerShell" />
+</div>
 
 ---
 
-### GitHub Activity
+## 📊 GitHub Analytics
 
 <div align="center">
   <img height="165" src="https://github-readme-stats.vercel.app/api?username=Squearex&show_icons=true&rank_icon=github&theme=tokyonight&hide_border=true&bg_color=03070d&title_color=63bce7&icon_color=38bdf8&text_color=8aa3b4&border_radius=10" alt="GitHub Stats" />
@@ -88,11 +98,17 @@ Founder of **SX Development**, focused on systems software, server infrastructur
   <img src="https://streak-stats.demolab.com?user=Squearex&theme=tokyonight&hide_border=true&background=03070d&ring=63bce7&fire=11bcff&currStreakLabel=63bce7&sideLabels=8aa3b4&dates=5c7d91&border_radius=10" alt="GitHub Streak" />
 </div>
 
+<br />
+
+<div align="center">
+  <img src="https://github-readme-activity-graph.vercel.app/graph?username=Squearex&bg_color=03070d&color=8aa3b4&line=38bdf8&point=ffffff&area=true&area_color=11bcff&hide_border=true&radius=10" alt="GitHub Activity Graph" width="100%" />
+</div>
+
 ---
 
-### Contact
+## 🌐 Contact
 
-For SX Development information and project updates, visit **[sxside.com](https://sxside.com)**.
+For **SX Development** updates, releases, and inquiries, visit **[sxside.com](https://sxside.com)**.
 
 ---
 
