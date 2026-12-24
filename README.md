@@ -1,7 +1,9 @@
-<h1 align="center">Squearex</h1>
+<p align="center">
+  <img src="assets/sx-development.svg" alt="SX Development" width="620" />
+</p>
 
 <p align="center">
-  <strong>Founder &amp; Systems Architect at SX Development</strong><br />
+  <strong>Squearex · Founder &amp; Systems Architect</strong><br />
   Systems software, SCUM server tooling, and Windows desktop applications
 </p>
 <p align="center">
