@@ -32,20 +32,14 @@ struct Developer {
 
 ### 🚀 Featured Projects
 
-| Project | What it is | Stack |
+| Project | What it is | Availability |
 | :--- | :--- | :--- |
-| 🍎 **[Nectar](https://github.com/Squearex/Nectar)** | macOS-style shell for Windows — menubar, Dynamic Island notch, Dock and Spotlight launcher | `Tauri v2` `React 19` `TypeScript` `Rust` |
-| 🔐 **[BlackVault](https://github.com/Squearex/blackvault)** | Zero-knowledge, end-to-end encrypted vault — Windows app + [vault.sxside.com](https://vault.sxside.com) | `TypeScript` `E2EE` `Next.js` |
-| 🛡️ **[SCUM LiteMod](https://github.com/Squearex/SCUM-LiteMod)** | C++ modding framework for SCUM dedicated servers (UE4.27) — `ProcessEvent` hooks via MinHook, dynamic memory patching, O(1) player pool | `C++` `MinHook` `Lua` |
-| 🌉 **[XONE Bridge](https://github.com/Squearex/XONE-Bridge)** | LiteMod ↔ scum-next bridge & bot automation — the Go rewrite of SCUMUnified, single binary, ~10–20 MB RAM | `Go` |
-| ⚡ **[SCUM LiteM SDK](https://github.com/Squearex/SCUM-LiteM-SDK)** | Reverse-engineered SDK for SCUM internals — engine structs, dynamic offsets and low-level C interfaces | `C` `C++` `IDA Pro` |
-| 🖱️ **[mchose-hub](https://github.com/Squearex/mchose-hub)** | Open-source Rust + Tauri configurator for MCHOSE mice, speaking USB HID directly instead of the official M HUB | `Rust` `Tauri` `HID` |
-| ⛏️ **[Aether / Horizon](https://github.com/Squearex/AetherClient)** | Minecraft: Java Edition, rewritten in Rust — same worlds and rules, verified against the Java game | `Rust` |
-| 🌐 **[sx-portal](https://github.com/Squearex/sx-portal)** | SX Development portal — SSO, staff agreements and landing | `Next.js` `TypeScript` |
-| 🎮 **[steam-switcher](https://github.com/Squearex/steam-switcher)** | FACEIT-style matchmaking platform for CS:S | `TypeScript` |
-| 📊 **[sx-servers-react](https://github.com/Squearex/sx-servers-react)** | Live multi-server status site for SX Servers | `React` `TypeScript` |
+| 🌌 **Aether Client Releases** | Closed-source binary distribution for the Aether Launcher | [Public releases](https://github.com/Squearex/aether-client-releases) |
+| 🍎 **Nectar** | A macOS-inspired shell for Windows, with a menubar, Dynamic Island, Dock and Spotlight launcher | Source repository is private |
+| 🛡️ **SCUM LiteMod & XONE Bridge** | SCUM server modding and server-integration tooling | Source repositories are private |
+| 🔐 **BlackVault** | Zero-knowledge, end-to-end encrypted vault | Source repository is private |
 
-<p align="center"><sub><a href="https://github.com/Squearex?tab=repositories">→ See all repositories</a></sub></p>
+<p align="center"><sub>More of my work is in private repositories. Visit <a href="https://sxside.com">SX Development</a> for more.</sub></p>
 
 ---
 
