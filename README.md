@@ -1,4 +1,4 @@
-<h1 align="center"><span style="color:#63bce7">SX</span> <span style="color:#ffffff">Development</span></h1>
+<h1 align="center">SX Development</h1>
 
 <p align="center">
   <strong>Squearex · Founder &amp; Systems Architect</strong><br />
